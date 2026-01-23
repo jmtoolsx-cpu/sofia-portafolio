@@ -172,7 +172,7 @@ export function Hero() {
             <div className="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden border-4 border-background">
               <Image
                 src="/profile.png"
-                alt="Cristian Higuita"
+                alt="Juan Esteban"
                 fill
                 className="object-cover"
                 priority

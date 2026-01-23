@@ -1,6 +1,6 @@
-# Portfolio de Cristian Higuita
+# Portfolio de Juan Esteban
 
-Portafolio profesional moderno para Cristian Daniel Higuita Pérez - Asesor Comercial y Profesional en Producción.
+Portafolio profesional moderno para Juan Esteban - Asesor Comercial.
 
 ## 🚀 Tecnologías
 
@@ -18,6 +18,6 @@ npm run dev
 
 ## 📧 Contacto
 
-- **Email**: cristianhipe@gmail.com
-- **WhatsApp**: +57 333 237 0940
+- **Email**: pendiente@email.com
+- **WhatsApp**: +57 322 689 2249
 - **Ubicación**: Medellín, Antioquia

@@ -10,19 +10,19 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Cristian Higuita | Asesor Comercial',
+  title: 'Juan Esteban | Asesor Comercial',
   description:
-    'Asesor Comercial. Persona dinámica, responsable y con vocación de servicio.',
+    'Asesor Comercial. Persona dinámica, responsable con competencias en IA y Ofimática.',
   generator: 'Next.js',
   keywords: [
-    'Cristian Higuita',
+    'Juan Esteban',
     'Asesor Comercial',
-    'Producción',
-    'Bodega',
+    'Ventas',
+    'CESDE',
     'Medellín',
   ],
-  authors: [{ name: 'Cristian Higuita' }],
-  creator: 'Cristian Higuita',
+  authors: [{ name: 'Juan Esteban' }],
+  creator: 'Juan Esteban',
   icons: {
     icon: [
       {
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_ES',
-    title: 'Cristian Higuita | Asesor Comercial',
+    title: 'Juan Esteban | Asesor Comercial',
     description:
       'Profesional dinámico con experiencia en asesoría comercial.',
     images: [],
@@ -74,7 +74,7 @@ export default function RootLayout({
         <meta name="theme-color" content="#0a0a0a" />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
       </head>
-      <body className={`${_geist.className} font-sans antialiased`}>
+      <body className={`${_geist.className} font-sans antialiased`} suppressHydrationWarning>
         <ThemeProvider
           attribute="class"
           defaultTheme="system"
