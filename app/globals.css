@@ -4,7 +4,7 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Modern Purple Theme - Creative & Innovative */
+  /* Feminine Rose/Magenta Theme - Elegant & Modern */
   --background: #ffffff;
   --foreground: #0f172a;
   --card: rgba(255, 255, 255, 0.9);
@@ -12,44 +12,44 @@
   --popover: #ffffff;
   --popover-foreground: #0f172a;
 
-  /* Primary: Violet/Purple */
-  --primary: #7c3aed;
+  /* Primary: Rose/Magenta */
+  --primary: #db2777;
   --primary-foreground: #ffffff;
-  --primary-glow: rgba(124, 58, 237, 0.3);
+  --primary-glow: rgba(219, 39, 119, 0.3);
 
-  /* Secondary: Cool Gray */
+  /* Secondary: Warm Gray */
   --secondary: #6b7280;
   --secondary-foreground: #ffffff;
   --secondary-glow: rgba(107, 114, 128, 0.3);
 
-  /* Tertiary: Orange/Amber for vibrant accents */
-  --tertiary: #ea580c;
-  --tertiary-glow: rgba(234, 88, 12, 0.3);
+  /* Tertiary: Fuchsia/Purple for vibrant accents */
+  --tertiary: #c026d3;
+  --tertiary-glow: rgba(192, 38, 211, 0.3);
 
-  --muted: #f3f4f6;
+  --muted: #fdf2f8;
   --muted-foreground: #374151;
 
-  --accent: #f5f3ff;
-  --accent-foreground: #7c3aed;
+  --accent: #fdf2f8;
+  --accent-foreground: #db2777;
 
   --destructive: #ef4444;
   --destructive-foreground: #ffffff;
 
-  --border: #e5e7eb;
-  --input: #e5e7eb;
-  --ring: #7c3aed;
+  --border: #fce7f3;
+  --input: #fce7f3;
+  --ring: #db2777;
 
   --radius: 0.75rem;
 
   /* Glass Effects */
   --glass-bg: rgba(255, 255, 255, 0.85);
-  --glass-border: rgba(124, 58, 237, 0.2);
+  --glass-border: rgba(219, 39, 119, 0.2);
   --glass-strong-bg: #ffffff;
-  --glass-strong-border: rgba(124, 58, 237, 0.2);
+  --glass-strong-border: rgba(219, 39, 119, 0.2);
 }
 
 .dark {
-  /* Modern Purple Dark Theme */
+  /* Feminine Rose/Magenta Dark Theme */
   --background: #0f172a;
   --foreground: #f8fafc;
   --card: rgba(15, 23, 42, 0.8);
@@ -57,17 +57,17 @@
   --popover: #1e293b;
   --popover-foreground: #f8fafc;
 
-  /* Primary: Light Violet */
-  --primary: #a78bfa;
+  /* Primary: Light Pink */
+  --primary: #f472b6;
   --primary-foreground: #0f172a;
-  --primary-glow: rgba(167, 139, 250, 0.4);
+  --primary-glow: rgba(244, 114, 182, 0.4);
 
-  /* Secondary: Cool Gray */
+  /* Secondary: Warm Gray */
   --secondary: #9ca3af;
   --secondary-foreground: #0f172a;
 
-  /* Tertiary: Orange for dark mode */
-  --tertiary: #fb923c;
+  /* Tertiary: Light Fuchsia for dark mode */
+  --tertiary: #e879f9;
 
   --muted: #1e293b;
   --muted-foreground: #9ca3af;
@@ -80,13 +80,13 @@
 
   --border: #334155;
   --input: #334155;
-  --ring: #a78bfa;
+  --ring: #f472b6;
 
   /* Dark Glass */
   --glass-bg: rgba(15, 23, 42, 0.6);
-  --glass-border: rgba(167, 139, 250, 0.15);
+  --glass-border: rgba(244, 114, 182, 0.15);
   --glass-strong-bg: rgba(20, 20, 40, 0.7);
-  --glass-strong-border: rgba(167, 139, 250, 0.2);
+  --glass-strong-border: rgba(244, 114, 182, 0.2);
 }
 
 @theme inline {

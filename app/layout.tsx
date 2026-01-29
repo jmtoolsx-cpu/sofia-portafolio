@@ -10,19 +10,19 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Juan Esteban | Asesor Comercial',
+  title: 'Sofia Londoño | Auxiliar Veterinaria & Eventos',
   description:
-    'Asesor Comercial. Persona dinámica, responsable con competencias en IA y Ofimática.',
+    'Joven responsable, comprometida y optimista. Estudiante de Auxiliar Veterinaria con experiencia en organización de eventos y atención al cliente.',
   generator: 'Next.js',
   keywords: [
-    'Juan Esteban',
-    'Asesor Comercial',
-    'Ventas',
-    'CESDE',
+    'Sofia Londoño',
+    'Auxiliar Veterinaria',
+    'Organización de Eventos',
+    'Atención al Cliente',
     'Medellín',
   ],
-  authors: [{ name: 'Juan Esteban' }],
-  creator: 'Juan Esteban',
+  authors: [{ name: 'Sofia Londoño' }],
+  creator: 'Sofia Londoño',
   icons: {
     icon: [
       {
@@ -43,9 +43,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_ES',
-    title: 'Juan Esteban | Asesor Comercial',
+    title: 'Sofia Londoño | Auxiliar Veterinaria & Eventos',
     description:
-      'Profesional dinámico con experiencia en asesoría comercial.',
+      'Joven profesional con experiencia en atención al cliente y organización de eventos.',
     images: [],
   },
   robots: {

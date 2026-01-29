@@ -47,7 +47,7 @@ export function Contact() {
                 className="relative overflow-hidden bg-gradient-to-r from-primary to-secondary hover:from-primary/90 hover:to-secondary/90 text-white font-bold h-14 px-8 text-lg shadow-xl shadow-primary/30"
               >
                 <a
-                  href="https://wa.me/573226892249"
+                  href="https://wa.me/573246287065"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3"
@@ -61,7 +61,7 @@ export function Contact() {
             {/* Social Links */}
             <div className="mt-12 flex justify-center gap-6">
               <a
-                href="mailto:pendiente@email.com"
+                href="mailto:anamarulanda8@gmail.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 glass rounded-full hover:bg-muted transition-colors group/icon border border-border"

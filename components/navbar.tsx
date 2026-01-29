@@ -27,7 +27,7 @@ export function Navbar() {
         <div className="max-w-6xl mx-auto glass-strong rounded-2xl px-6 h-16 flex items-center justify-between">
           {/* Animated Logo */}
           <a href="#" className="relative group">
-            <span className="font-bold text-xl sm:text-2xl gradient-text">Juan Esteban</span>
+            <span className="font-bold text-xl sm:text-2xl gradient-text">Sofia Londoño</span>
             <motion.div
               className="absolute -inset-2 bg-gradient-to-r from-primary/20 to-secondary/20 rounded-lg blur-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"
               initial={false}
@@ -74,7 +74,7 @@ export function Navbar() {
               size="sm"
               className="relative overflow-hidden bg-gradient-to-r from-primary to-secondary hover:from-primary/90 hover:to-secondary/90 text-white font-semibold shimmer-btn hidden sm:flex gap-2 shadow-lg shadow-primary/25"
             >
-              <a href="https://wa.me/573007405481" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/573246287065" target="_blank" rel="noopener noreferrer">
                 <Sparkles className="w-4 h-4" />
                 {t.nav.contact}
               </a>
